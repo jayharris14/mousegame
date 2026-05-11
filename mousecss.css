@@ -1,0 +1,103 @@
+#main{
+    background-color: black;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    overflow: hidden;
+}
+
+
+#mouse{
+ height: 80px;
+ width: 50px;
+ border-radius: 50%;
+ z-index: 0;
+ background-color: grey;
+ margin-left: 400px;
+ margin-top: 500px;
+ position: fixed;
+ visibility: hidden;
+}
+
+#title{
+    background-color: black;
+    height: 150%;
+    width: 140%;
+    position: absolute;
+    z-index: 4;
+    margin-top: -100px;
+    margin-left: -50px;
+}
+
+#start{
+    background-color: white;
+    border-color: green;
+    border-radius: 30%;
+    z-index: 0;
+    height: 40px;
+    width: 70px;
+    margin-left:250px;
+    font-size: 25px;
+    font-weight: 700;
+    padding-left: 15px;
+    padding-top: 10px;
+    color: green;
+}
+
+#logo{
+    height: 200px;
+    width: 280px;
+    margin-left: 390px;
+    margin-top: 150px;
+}
+
+#enter{
+    background-color: white;
+    border-color: green;
+    border-radius: 10%;
+    height: 40px;
+    width: 70px;
+    margin-left:500px;
+    margin-top: 200px;
+    font-size: 25px;
+    font-weight: 700;
+    padding-left: 15px;
+    padding-top: 10px;
+    color: yellow;
+    z-index: 3;
+    position: absolute;
+}
+
+
+
+
+
+#bar{
+    position: absolute;
+    border-color: purple;
+    height: 30px;
+    width: 200px;
+    margin-left: 20px;
+    margin-top: -47px;
+    border-style: solid;
+    border-radius: 10%;
+    border-width: 8px;
+}
+
+#power{
+    position:absolute;
+    background-color: green;
+    height: 30px;
+    width: 200px;
+}
+
+#gover{
+    height: 100px;
+    width: 100px;
+    margin-left:700px;
+    margin-top: 200px;
+    font-size: 25px;
+    font-weight: 700;
+    color: red;
+    position: absolute;
+}
