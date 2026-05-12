@@ -6,7 +6,7 @@
 
 
 <body id="main" onkeydown="move(event)">
-  <div id="instructions">Move the Mouse Over the Cheese to Eat to replenish health. Avoid the traps and don't let health reach 0.<div id="start" onclick="start()">Play</div> <div id="bar"><div id="power"></div></div>
+  <div id="instructions">Move the Mouse Over the Cheese to Eat to replenish health. Avoid the traps and don't let health reach 0.</div><div id="start" onclick="start()">Play</div> <div id="bar"><div id="power"></div>
 <div id="mouse"></div>
 <div id="title"><img id="logo" src="https://i.ibb.co/7dxV6V4k/mousetraplogo.png"><div id="enter" onclick="enter(event)">Enter</div></div>
 
@@ -51,6 +51,10 @@
     document.getElementById("logo").style.visibility="visible";
     document.getElementById("enter").style.visibility="visible";
     document.getElementById("mouse").style.visibility="hidden";
+      document.getElementById("bar").style.visibility="hidden";
+      document.getElementById("power").style.visibility="hidden";
+       document.getElementById("instructions").style.visibility="hidden";
+        document.getElementById("start").style.visibility="hidden";
     mouse.style.marginTop="500px";
   mouse.style.marginLeft="400px";
    /*  for (let i=0; i<traps.length; i++){
@@ -85,7 +89,7 @@
     trap.style.zIndex="3";
     trap.style.borderStyle="solid";
     trap.style.borderColor="grey";
-    trap.style.borderWidth="2px";
+    trap.style.borderWidth="4px";
     trap.style.position="absolute";
     trap.style.visibility="hidden";
     trapper.class="trapper";
@@ -95,10 +99,10 @@
     trapper.style.zIndex="3";
     trapper.style.borderStyle="solid";
     trapper.style.borderColor="red";
-    trapper.style.borderWidth="2px";
+    trapper.style.borderWidth="4px";
     trapper.style.position="absolute";
     trapper.style.visibility="hidden";
-    trapper.style.marginLeft="10px";
+    trapper.style.marginLeft="8px";
     cheese.style.marginTop=""+20+"px";
     cheese.style.visibility="visible";
     trap.style.marginLeft=""+x+"px";
@@ -189,12 +193,12 @@
     let trapper=document.createElement("div");
     trap.id="trap"+tcount;
     trap.class="trap";
-    trap.style.height="60px";
+ trap.style.height="60px";
     trap.style.width="40px";
     trap.style.zIndex="3";
     trap.style.borderStyle="solid";
     trap.style.borderColor="grey";
-    trap.style.borderWidth="2px";
+    trap.style.borderWidth="4px";
     trap.style.position="absolute";
     trap.style.visibility="hidden";
     trapper.class="trapper";
@@ -204,10 +208,10 @@
     trapper.style.zIndex="3";
     trapper.style.borderStyle="solid";
     trapper.style.borderColor="red";
-    trapper.style.borderWidth="2px";
+    trapper.style.borderWidth="4px";
     trapper.style.position="absolute";
     trapper.style.visibility="hidden";
-    trapper.style.marginLeft="10px";
+    trapper.style.marginLeft="8px";
     cheese.style.marginTop=""+20+"px";
     cheese.style.visibility="visible";
     trap.style.marginLeft=""+x+"px";
